@@ -6,7 +6,7 @@ A realistic, interactive 3D wall calendar built with Next.js, Framer Motion, and
 
 <div align="center">
    <img src="screenshots/01.png" alt="Screenshot 1" width="800">
-   <img src="screenshots/02.png" alt="Screenshot 2" width="800">
+   <!-- <img src="screenshots/02.png" alt="Screenshot 2" width="800"> -->
 </div>
 
 ## Getting Started
